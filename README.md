@@ -125,47 +125,7 @@ Currently building strong foundations in:
 
 ---
 
-## 📌 Featured Projects
 
-### 1. CampusConnect AI
-
-Full-stack MERN platform for managing campus events and student participation.
-
-**Highlights:**
-
-- Authentication system
-- Event dashboard
-- MongoDB backend
-- Protected frontend routes
-- Render deployment
-
----
-
-### 2. Inverted Pendulum Simulator Study
-
-A research/internship-based project where I am studying simulation, control theory, and code architecture.
-
-**Highlights:**
-
-- PID and LQR controller understanding
-- C++ simulation flow
-- Physics and mathematical modeling
-- CSV output analysis using Jupyter notebooks
-
----
-
-### 3. DSA Practice Repository
-
-A structured repository for solving and revising important DSA problems.
-
-**Focus Areas:**
-
-- Interview patterns
-- LeetCode-style problems
-- Clean C++ solutions
-- Notes and explanations
-
----
 
 ## 📊 GitHub Analytics
 
