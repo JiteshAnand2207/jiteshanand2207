@@ -21,7 +21,21 @@
 - 🚀 Goal: Build strong projects, clear interviews, and grow into a solid software engineer
 
 ---
+## 🔗 Connect With Me
 
+<p align="left">
+  <a href="mailto:jiteshanand2207@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+
+  <a href="https://github.com/jiteshanand2207">
+    <img src="https://img.shields.io/badge/GitHub-jiteshanand2207-black?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+
+  <a href="https://www.linkedin.com/in/jitesh-anand-2b7841359?utm_source=share_via&utm_content=profile&utm_medium=member_android">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+</p>
 ## 🚀 What I Am Working On
 
 ### 🏫 CampusConnect AI
