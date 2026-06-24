@@ -55,7 +55,20 @@ React, Node.js, Express.js, MongoDB, JWT, Bcrypt, Axios, Render
 - Frontend and UI improvement in progress
 
 ---
+### Custom Shell in C
 
+A mini Unix-like shell built in C to understand how command-line interpreters work internally.
+
+**Highlights:**
+
+- Implemented basic shell loop
+- Handled built-in commands like `exit`, `echo`, and `type`
+- Used PATH lookup to find executable commands
+- Practiced process creation and command execution concepts
+- Improved understanding of OS fundamentals and low-level C programming
+
+**Tech Stack:**  
+C, OS Concepts, Command Line, Process Handling
 ### ⚙️ Inverted Pendulum Simulator
 
 An internship project focused on understanding control systems and simulation.
